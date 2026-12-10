@@ -1,0 +1,15 @@
+{
+  "updated": "2026-12-10T11:22:52.922Z",
+  "minutes": 42,
+  "prompts": 31,
+  "toolCalls": 184,
+  "images": 16,
+  "clips": 9,
+  "credits": 224,
+  "tokensOut": 149958,
+  "tokensRead": 31060224,
+  "tokensWritten": 632003,
+  "claudeUsd": 19.62,
+  "geminiUsd": 1.17,
+  "totalUsd": 20.79
+}

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friendzone | AI friends who text you first</title>
+<meta name="description" content="AI friends who text you first. They remember your day and check in before you do.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://friendzone.ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friendzone">
+<meta property="og:url" content="https://friendzone.ai/">
+<meta property="og:title" content="Friendzone | AI friends who text you first">
+<meta property="og:description" content="AI friends who text you first. They remember your day and check in before you do.">
+<meta property="og:image" content="https://friendzone.ai/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friendzone: three AI friends on a cut-out collage, each with a first text message">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Friendzone | AI friends who text you first">
+<meta name="twitter:description" content="AI friends who text you first. They remember your day and check in before you do.">
+<meta name="twitter:image" content="https://friendzone.ai/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Inter:wght@400;500&family=Gochi+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-YN0RN82jt0Yf76h5wl2Na.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+  <div class="frame" id="frame">
+    <video class="layer" data-z="sky" poster="assets/layers/c-sky-3840.webp" src="assets/layers/sky-loop.mp4" autoplay muted loop playsinline preload="auto"></video>
+    <div class="layer paper" data-z="paper"></div>
+    <img class="layer" data-z="far" src="assets/layers/c-far-3840.webp" alt="">
+    <img class="layer" data-z="mid" src="assets/layers/c-mid-3840.webp" alt="A cut-out collage of palm trees, telephones, a disco ball, goldfish and a beach">
+
+    <div class="layer doodles" data-z="doodle" aria-hidden="true">
+      <span class="scribble s1">friends!<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M4 12 C 50 2, 120 18, 196 6" pathLength="1"/></svg></span>
+      <span class="scribble s2">they text first</span>
+      <span class="scribble s3">look who's typing...</span>
+      <svg class="spark k1" viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1Z"/></svg>
+      <svg class="heart k2" viewBox="0 0 40 36"><path d="M20 33 C4 22 2 12 8 6 C13 2 18 5 20 10 C22 5 28 1 33 6 C38 12 34 23 20 33Z"/></svg>
+    </div>
+
+    <img class="layer" data-z="near" src="assets/layers/c-near2-3840.webp" alt="">
+    <div class="layer" data-z="fly" aria-hidden="true">
+      <img class="sprite sp-cloud" src="assets/layers/sp-cloud.webp" alt="">
+      <span class="sprite sp-butterfly"><img src="assets/layers/sp-butterfly.webp" alt=""></span>
+    </div>
+  </div>
+
+  <!-- cover: logo, line, three friends -->
+  <div class="cover" id="cover">
+    <h1 class="logo" id="logo" aria-label="Friendzone"><img src="assets/friendzone-logo.svg" alt="Friendzone"></h1>
+    <p class="lede">AI friends who text you first.</p>
+    <div class="trio" id="trio"></div>
+    <div class="cta">
+      <button class="btn btn-solid btn-dl" type="button" data-open="get"><i class="fa-brands fa-apple" aria-hidden="true"></i>download app</button>
+      <a class="textus" href="#" data-open="get">
+        <span class="apps" aria-hidden="true"><i class="app wa fa-brands fa-whatsapp"></i><i class="app tg fa-brands fa-telegram"></i><i class="app im fa-solid fa-comment"></i></span>
+        <span class="textus-label">or just text friendzone</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- beat: the whole cast -->
+  <div class="beat" id="beat">
+    <h2>They text before you do.</h2>
+    <p>Pick your friends. They remember what you told them yesterday and ask about it today.</p>
+    <div class="marquee" id="marquee"><div class="row" id="row"></div><div class="phone" aria-hidden="true">
+      <div class="screen"><div class="strip" id="strip"></div></div>
+      <span class="btn-l b1"></span><span class="btn-l b2"></span><span class="btn-l b3"></span><span class="btn-r"></span>
+      <span class="status"><b>9:41</b><span class="island"></span><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></span>
+      <span class="glare"></span><span class="homebar"></span>
+    </div></div>
+    <div class="cta">
+      <button class="btn btn-solid btn-dl" type="button" data-open="get"><i class="fa-brands fa-apple" aria-hidden="true"></i>download app</button>
+      <a class="textus" href="#" data-open="get">
+        <span class="apps" aria-hidden="true"><i class="app wa fa-brands fa-whatsapp"></i><i class="app tg fa-brands fa-telegram"></i><i class="app im fa-solid fa-comment"></i></span>
+        <span class="textus-label">or just text friendzone</span>
+      </a>
+    </div>
+  </div>
+  <!-- site information: live totals from Plausible, shown only when the server has a key -->
+  <aside class="siteinfo" id="siteinfo" hidden aria-label="Site information">
+    <span class="live"></span>
+    <span><b id="si-visitors">0</b> visitors</span>
+    <span><b id="si-download">0</b> download taps</span>
+    <span><b id="si-text">0</b> chose to text</span>
+    <span><b id="si-number">0</b> numbers left</span>
+  </aside>
+</main>
+
+<div class="track" id="track"></div>
+
+<!-- how this page was made: its own document, separate from the site above -->
+<section class="made" id="made">
+  <div class="made-in">
+    <header class="made-head">
+      <h2>How this page was made</h2>
+      <p>We built this page by talking to an AI agent. No design tool, nothing typed by hand. We said what we wanted in plain sentences, and the agent drew the pictures, filmed the characters, put the page together and checked its own work. Here is the full recipe, with the real numbers.</p>
+    </header>
+
+    <dl class="made-stats">
+      <div><dt>Time from first prompt</dt><dd data-stat="time">34 min</dd></div>
+      <div><dt>Prompts typed</dt><dd data-stat="prompts">24</dd></div>
+      <div><dt>Steps the agent took</dt><dd data-stat="toolCalls">134</dd></div>
+      <div><dt>Images generated</dt><dd data-stat="images">16</dd></div>
+      <div><dt>Video clips generated</dt><dd data-stat="clips">9</dd></div>
+      <div><dt>Cost at list prices</dt><dd data-stat="total">$15.78</dd></div>
+    </dl>
+
+    <ol class="made-steps">
+      <li>
+        <div class="made-text">
+          <h3>Start with two references and one sentence</h3>
+          <p>Our brief was two links and an idea: a cut-out photo collage from one site, tall character cards from another, and "AI friends who text you first". Pointing at things that already exist is faster and more exact than describing a style from scratch.</p>
+          <p>Most of our prompts were under fifteen words. These are real ones from the session.</p>
+        </div>
+        <div class="made-show made-said">
+          <span>can we turn it into a website?</span>
+          <span>so a combination of the two ideas</span>
+          <span>AI characters like this</span>
+          <span>there should be more layers, right?</span>
+          <span>replace the character images with videos of them</span>
+        </div>
+      </li>
+
+      <li>
+        <div class="made-text">
+          <h3>Paint the scene as separate layers</h3>
+          <p>A flat picture cannot move. So we had the scene generated as four pictures that stack: a sky, then far, middle and near clippings, each on a see-through background. Every prompt says exactly which part of the frame must stay empty, so the layers leave room for each other and for the text.</p>
+          <p>The earlier layer is handed back to the image model as a reference, which is what keeps the paper edges and colours consistent from one layer to the next.</p>
+          <pre class="made-prompt">A playful maximalist cut-out paper collage made of scissor-cut vintage magazine photo clippings, arranged as two dense clusters hugging the left edge and the right edge of the 16:9 frame and a low strip along the bottom edge, bleeding off those edges. The central 46% of the width from top down to the lower 20% stays completely empty and transparent, and the top 20% is mostly empty. ...</pre>
+        </div>
+        <div class="made-show made-layers">
+          <figure><img src="assets/layers/c-sky-3840.webp" alt="" loading="lazy"><figcaption>1. Sky</figcaption></figure>
+          <figure><img src="assets/layers/c-far-3840.webp" alt="" loading="lazy"><figcaption>2. Far</figcaption></figure>
+          <figure><img src="assets/layers/c-mid-3840.webp" alt="" loading="lazy"><figcaption>3. Middle</figcaption></figure>
+          <figure><img src="assets/layers/c-near2-3840.webp" alt="" loading="lazy"><figcaption>4. Near</figcaption></figure>
+        </div>
+      </li>
+
+      <li>
+        <div class="made-text">
+          <h3>Give every layer a depth</h3>
+          <p>Depth on a screen is an illusion with one rule: things close to you move more than things far away. We gave each layer three numbers, and the page reads your pointer and your scroll position and moves every layer by its own amount.</p>
+          <p>Nothing is a recorded animation. Every frame is worked out from how far you have scrolled, which is why scrolling back up plays it all in reverse.</p>
+        </div>
+        <div class="made-show">
+          <table class="made-table">
+            <thead><tr><th>Layer</th><th>Follows pointer</th><th>Lifts on scroll</th><th>Zooms on scroll</th></tr></thead>
+            <tbody>
+              <tr><td>Sky</td><td>0.25</td><td>3</td><td>0.02</td></tr>
+              <tr><td>Far clippings</td><td>0.6</td><td>12</td><td>0.08</td></tr>
+              <tr><td>Middle clippings</td><td>1.1</td><td>-2</td><td>0.22</td></tr>
+              <tr><td>Handwriting</td><td>1.6</td><td>-4</td><td>0.34</td></tr>
+              <tr><td>Near clippings</td><td>2.4</td><td>-8</td><td>0.6</td></tr>
+            </tbody>
+          </table>
+          <p class="made-cap">The near layer follows the pointer almost ten times as much as the sky. That gap is the whole effect.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="made-text">
+          <h3>Cast the characters, then film them</h3>
+          <p>Each friend began as one still portrait from a single formula: an art style, one sentence about the person, then fixed framing rules so all the cards line up. Every prompt also says the character must be original and not based on anyone real or any existing character.</p>
+          <p>A video model then turned each still into a four second silent clip at a small size. The still stays on as the first frame, so the card shows a face straight away and starts moving when the clip arrives.</p>
+          <pre class="made-prompt">High quality modern anime key visual illustration, clean line art, cinematic lighting. A cheerful young woman with a copper-red bob and freckles, oversized yellow hoodie, sitting cross-legged on a bedroom floor with string lights, waving at the viewer. Vertical 9:16 portrait, full bleed, subject centred with the face in the upper half, the bottom third calmer and darker. An original character, not based on any existing character or real person. No text, no logos, no watermark.</pre>
+        </div>
+        <div class="made-show made-cast">
+          <figure><img src="assets/ch/mina.webp" alt="Mina, a still portrait" loading="lazy"><figcaption>Still</figcaption></figure>
+          <figure><video src="assets/ch/mina.mp4" poster="assets/ch/mina.webp" aria-label="Mina, a short clip" autoplay muted loop playsinline preload="none"></video><figcaption>Clip</figcaption></figure>
+        </div>
+      </li>
+
+      <li>
+        <div class="made-text">
+          <h3>Look at it, then throw things away</h3>
+          <p>After each change the agent opened the page in a browser with no window, took pictures at several scroll positions and looked at them before reporting back. That catches the obvious mistakes before we ever see them.</p>
+          <p>It does not catch taste. The first version was a calm bedroom scene, built from four images, and it was simply the wrong idea. We threw it out after one look next to a screenshot of the reference. A quarter of the images we made for this page are not on it, and that is normal.</p>
+        </div>
+        <div class="made-show">
+          <ul class="made-lessons">
+            <li><span>Show, do not describe</span>A screenshot of what you mean beats a paragraph about it.</li>
+            <li><span>Ask for layers, not a picture</span>Anything that should move has to be its own piece.</li>
+            <li><span>Say what must stay empty</span>Image models fill space unless told where not to.</li>
+            <li><span>Expect waste</span>Generating is cheap. Keeping a wrong idea is not.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+
+    <div class="made-cost">
+      <h3>What was used, and what it cost</h3>
+      <table class="made-table">
+        <thead><tr><th>Tool</th><th>What it did</th><th>How much</th><th>Cost</th></tr></thead>
+        <tbody>
+          <tr><td>Claude Code, Fable 5.2</td><td>Understood the brief, wrote the prompts, built and checked the page</td><td><span data-stat="tokensOut">106K</span> tokens written, <span data-stat="tokensRead">19.5M</span> re-read from cache</td><td data-stat="claude">$14.61</td></tr>
+          <tr><td>Gemini Nano Banana 3</td><td>Sky, collage layers and character portraits</td><td>8 images at 4K, 8 at 1K</td><td data-stat="gemini">$1.17</td></tr>
+          <tr><td>Seedance 2.5 on Higgsfield</td><td>Character clips and the moving sky</td><td>8 clips of 4 seconds, 1 of 8 seconds</td><td>224 credits</td></tr>
+          <tr><td>Firecrawl</td><td>Read the two reference sites</td><td>3 pages</td><td>A few credits</td></tr>
+          <tr><td>Google Fonts, Font Awesome, libphonenumber</td><td>Typefaces, icons, phone number checking</td><td>Loaded by the page</td><td>Free</td></tr>
+        </tbody>
+      </table>
+      <p class="made-cap">Dollar figures are what the usage would cost at public pay-as-you-go prices, worked out from the session records. Higgsfield bills in plan credits, so it is left in credits. Most of the Claude figure is the agent re-reading its own conversation on every step, which is why caching matters: the same reading at full price would have cost about ten times as much.</p>
+    </div>
+
+    <p class="made-foot">The page itself is three plain files with no framework. Figures last updated <span data-stat="updated">10 December 2026</span>.</p>
+  </div>
+</section>
+
+<a class="bd-badge" href="https://supabase.com/builderday/city/seoul" target="_blank" rel="noopener" aria-label="Built at Supabase Builder Day Seoul"><img src="assets/builder-day.png" alt="Builder Day" width="540" height="187"></a>
+
+<dialog id="dlg-get">
+  <form method="dialog">
+    <div class="dlg-friend">
+      <img id="dlg-pic" src="assets/ch/mina.webp" alt="">
+      <div class="dlg-who"><span class="name" id="dlg-name">Mina</span><span class="dlg-tag" id="dlg-tag">texts every morning</span></div>
+    </div>
+    <p class="dlg-msg" id="dlg-msg">morning!! did you sleep ok?</p>
+    <h3>Where should <span id="dlg-name2">Mina</span> text you?</h3>
+    <p>Friendzone is almost here. Leave your number and <span id="dlg-name3">Mina</span> will text you first when we open.</p>
+    <div class="tel">
+      <label class="cc">
+        <span id="cc-code">+1</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        <select id="cc" name="country" aria-label="Country"></select>
+      </label>
+      <input id="tel" type="tel" name="phone" placeholder="phone number" autocomplete="tel-national" inputmode="tel" aria-label="Phone number">
+    </div>
+    <p class="dlg-note" id="dlg-note">One text when we open. Nothing else.</p>
+    <div class="dlg-actions">
+      <button class="btn btn-solid" value="ok">text me first</button>
+      <button class="dlg-skip" value="cancel">not now</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1.11.4/bundle/libphonenumber-min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

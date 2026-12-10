@@ -1,0 +1,7 @@
+work
+qa-captures
+.agents
+.claude
+.gitignore
+.env.local
+.env*
